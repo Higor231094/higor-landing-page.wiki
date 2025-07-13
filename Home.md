@@ -125,19 +125,19 @@
     }
     <section id="projetos">
       <h2>Projetos</h2>
-
+    }
       <article>
         <h3>Programa de Treinamento HM Sports 10</h3>
         <p>Desenvolvimento e aplicação de metodologias de treino para atletas de base e amadores com foco em performance e saúde.</p>
       </article>
-
+    }
       <article>
         <h3>Palestra “Atividade Física e Postura Escolar”</h3>
         <p>Apresentação educativa realizada em escolas para conscientizar estudantes sobre os benefícios da prática regular de exercícios físicos.</p>
       </article>
     </section>
   </main>
-
+   }
   <aside id="extras">
     <h2>Informações Extras</h2>
     <p><strong>Curiosidades:</strong> Apaixonado por futebol desde criança e sempre em busca de inovação no treinamento.</p>
