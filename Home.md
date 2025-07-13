@@ -10,7 +10,6 @@
       font-family: 'Segoe UI', sans-serif;
       background-color: #f2f2f2;
       color: #333;
-    }
     header {
       background-color: #d62424;
       color: white;
