@@ -52,24 +52,23 @@
     ul {
       list-style: none;
       padding: 0;
-    }
+  
     li {
       background-color: #ffe5e5;
       padding: 10px;
       margin-bottom: 10px;
       border-left: 5px solid #d62424;
-    }
     article {
+     }
       background-color: #f4f4f4;
       padding: 15px;
       margin-top: 10px;
       border-left: 5px solid #d62424;
-    }
     aside {
+    }
       background-color: #ffecec;
       padding: 20px;
       margin: 40px auto;
-      border-radius: 5px;
     }
     footer {
       background-color: #d62424;
