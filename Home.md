@@ -46,7 +46,6 @@
     }
     section {
       margin-bottom: 40px;
-    }
     h2 {
       color: #d62424;
       margin-bottom: 12px;
