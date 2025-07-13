@@ -92,26 +92,26 @@
   </style>
 </head>
 <body>
-
+    }
   <header>
     <h1>Higor Moraes</h1>
     <p>“Disciplina e performance em cada treino.”</p>
     <img src="avatar.jpeg" alt="Foto de Higor Moraes">
   </header>
-
+    }
   <nav>
     <a href="#sobre">Sobre mim</a>
     <a href="#habilidades">Habilidades</a>
     <a href="#projetos">Projetos</a>
     <a href="#extras">Extras</a>
   </nav>
-
+    }
   <main>
     <section id="sobre">
       <h2>Sobre mim</h2>
       <p>Sou preparador físico e treinador com foco em desenvolvimento atlético e desempenho no futebol. Atuo pela HM Sports 10, buscando sempre unir ciência, prática e resultados no campo.</p>
     </section>
-
+    }
     <section id="habilidades">
       <h2>Habilidades</h2>
       <ul>
@@ -122,7 +122,7 @@
         <li>Apresentações educativas e workshops</li>
       </ul>
     </section>
-
+    }
     <section id="projetos">
       <h2>Projetos</h2>
 
